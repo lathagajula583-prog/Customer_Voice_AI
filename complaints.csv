@@ -1,0 +1,25 @@
+complaint_id,customer_feedback,category,sentiment
+1,The delivery was very late,Delivery,Negative
+2,The product quality is excellent,Product,Positive
+3,Customer support was not helpful,Support,Negative
+4,I am happy with the service,Service,Positive
+5,My order arrived damaged,Delivery,Negative
+6,The app is very easy to use,Application,Positive
+7,I received the wrong product,Product,Negative
+8,The support team solved my issue,Support,Positive
+9,The refund process is too slow,Payment,Negative
+10,Excellent customer experience,Service,Positive
+11,The delivery was delayed and I am unhappy,Delivery,Negative
+12,The product is broken and useless,Product,Negative
+13,Customer service ignored my complaint,Support,Negative
+14,The payment failed several times,Payment,Negative
+15,The app keeps crashing and not working,Application,Negative
+16,My order arrived on time and in good condition,Delivery,Positive
+17,The product quality is amazing and excellent,Product,Positive
+18,Customer support was friendly and helpful,Support,Positive
+19,The refund was processed quickly,Payment,Positive
+20,The application works smoothly and perfectly,Application,Positive
+21,The product is broken and delivery was late,Delivery,Negative
+22,The customer support team was very helpful and solved my issue quickly,Delivery,Positive
+23,The customer support team was very helpful and solved my issue quickly,General,Positive
+24,"The customer support team was very helpful and solved my issue quickly",General,Positive
